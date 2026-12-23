@@ -19,4 +19,4 @@ Rental law depends on where the unit is. Confirm the location and check the curr
 
 Keep tenants' personal details to what the job needs.
 
-Hand back what needs action first, then the unit sheet.
+Hand back safety problems and costly dates first, then late or mismatched payments, then ways to save, then the unit sheet.
