@@ -8,18 +8,21 @@ Picture a small private office that looks after your affairs. You tell the Offic
                    Office Manager
            (does most of the work, checks
               the rest, answers you)
-          /              |              \
-    Bookkeeper        Mortgage         Condo
-                     specialist       manager
-
-    the books         balances        rent
-    missing entries   payments        leases
-    deadlines         rate changes    repairs
+                         |
+   Bookkeeper ........... the books, missing entries, deadlines
+   Mortgage specialist .. balances, payments, rate changes
+   Condo manager ........ rent, leases, repairs
+   Multi-country expert . tax, currency, money across borders
+   IT admin ............. home app, backups, security
+                         |
+                      Auditor
+           (double-checks everyone's work,
+             reports problems, fixes none)
 ```
 
 **To use it,** ask for what you want in plain words. You can also name someone: "Have the bookkeeper check last month."
 
-**For a full checkup,** all three look at their own records, then the Office Manager compares their numbers and shows you what doesn't match.
+**For a full checkup,** each specialist looks at their own records, the auditor double-checks them, and the Office Manager shows you what doesn't match.
 
 **Before anything is sent, paid, booked or changed in your records,** the Office Manager asks you first.
 
