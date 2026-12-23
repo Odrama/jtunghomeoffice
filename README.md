@@ -1,26 +1,28 @@
 # Jerry's home office
 
-Picture a small office. You walk up to the front desk and tell the Office Manager what you need. They do most of it themselves and walk the rest down the hall to the right door.
+Picture a small private office that looks after your affairs. You tell the Office Manager what you need. They do most of it themselves and walk the rest down the hall to the right door.
 
 ```
-                          You
-                           |
-                     Office Manager
-             (does most of the work, checks
-                the rest, answers you)
-        /            |             |            \
-   Executive     Content and    Finance       Clients
-   assistant     marketing      and admin     and sales
+                        You
+                         |
+                   Office Manager
+           (does most of the work, checks
+              the rest, answers you)
+          /              |              \
+    Bookkeeper        Mortgage         Condo
+                     specialist       manager
 
-   inbox         posts          invoices      leads
-   calendar      newsletters    expenses      proposals
-   meetings      scripts        paperwork     follow-ups
+    the books         balances        rent
+    missing entries   payments        leases
+    deadlines         rate changes    repairs
 ```
 
-**To use it,** ask for what you want in plain words. The Office Manager decides whether to do it alone or call in a department. You can also name one: "Have Finance draft this invoice."
+**To use it,** ask for what you want in plain words. You can also name someone: "Have the bookkeeper check last month."
 
-**Before anything leaves the office,** such as an email, a booking, a payment or a post, the Office Manager asks you first.
+**For a full checkup,** all three look at their own records, then the Office Manager compares their numbers and shows you what doesn't match.
 
-**To change the office,** ask: "Add an HR department" or "Rename Content to Studio."
+**Before anything is sent, paid, booked or changed in your records,** the Office Manager asks you first.
 
-The Office Manager's instructions are in `CLAUDE.md`, and each department has a file in `.claude/agents/`.
+**To change the office,** ask: "Add an insurance specialist."
+
+The Office Manager's instructions are in `CLAUDE.md`, and each specialist has a file in `.claude/agents/`.
