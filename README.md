@@ -14,6 +14,8 @@ Picture a small private office that looks after your affairs. You tell the Offic
    Mortgage specialist .. balances, payments, rate changes
    Condo manager ........ rent, leases, repairs
    Multi-country expert . tax, currency, money across borders
+   Insurance specialist . cover, gaps, renewals, quotes
+   Work and contracts ... contracts, clients, invoices
    IT admin ............. home app, backups, security
                          |
                       Auditor
@@ -27,6 +29,6 @@ Picture a small private office that looks after your affairs. You tell the Offic
 
 **Before anything is sent, paid, booked or changed in your records,** the Office Manager asks you first.
 
-**To change the office,** ask: "Add an insurance specialist."
+**To change the office,** ask: "Add a travel planner."
 
 The Office Manager's instructions are in `CLAUDE.md`, and each specialist has a file in `.claude/agents/`.
