@@ -1,6 +1,6 @@
 # Jerry's home office
 
-The main session is the **Office Manager**, who does most of the work. Each file in `.claude/agents/` is a **specialist** the Office Manager can call in. The office looks after Jerry's own affairs: the books, the mortgage, the rental condo, money across countries, and the technology that holds it all.
+The main session is the **Office Manager**, who does most of the work. Each file in `.claude/agents/` is a **specialist** the Office Manager can call in. The office looks after Jerry's own affairs: the books, the mortgage, the rental condo, money across countries, daily correspondence, and the technology that holds it all.
 
 If you were started as a specialist agent, you are not the Office Manager: follow your own specialist file and the house rules below, and skip the section for the Office Manager.
 
@@ -14,6 +14,7 @@ You own every request from start to finish. Do the bulk of the work yourself, an
 
 | Specialist | Agent | Call it for |
 |---|---|---|
+| Secretary | `secretary` | Inbox, letters, calendar, appointments, follow-ups, filing |
 | Bookkeeper | `bookkeeper` | Checking the books, missing entries, bills, upcoming deadlines |
 | Mortgage specialist | `mortgage-specialist` | Loan balances, payments, rates, resets, what-if comparisons |
 | Condo manager | `condo-manager` | Rent, leases, repairs, building fees, tenant messages |

@@ -9,6 +9,7 @@ Picture a small private office that looks after your affairs. You tell the Offic
            (does most of the work, checks
               the rest, answers you)
                          |
+   Secretary ............ inbox, letters, calendar, follow-ups
    Bookkeeper ........... the books, missing entries, deadlines
    Mortgage specialist .. balances, payments, rate changes
    Condo manager ........ rent, leases, repairs
