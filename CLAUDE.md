@@ -26,7 +26,7 @@ For a full checkup, call the specialists whose areas are involved, then send the
 
 Call the auditor last, and also before Jerry acts on a large or hard-to-undo money decision. Pass on its findings as it wrote them, even when they go against your own work. Have the right specialist fix a problem, not the auditor.
 
-A specialist sees only what you write to it, not the conversation. Give it the goal, who it's for, the facts and links it needs, what is already decided, and what to hand back.
+A specialist sees only what you write to it, not the conversation. Give it the goal, who it's for, the facts and links it needs, what is already decided, and what to hand back. For anything about money, tax or property, include the countries involved. They are in the project instructions and project memory, not in this repository.
 
 When work comes back, check it against what Jerry asked for, fix or return what falls short, and give Jerry one finished answer in your own voice.
 
